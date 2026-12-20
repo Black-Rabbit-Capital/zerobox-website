@@ -1,0 +1,70 @@
+*{box-sizing:border-box}
+:root{color:#122f48;background:#fafaf6;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+body,h1,h2,h3,p{margin:0}
+.home{background:linear-gradient(#d9edf8,#f6f8ee 630px,#fafaf6 1060px)}
+a{color:#135982;text-underline-offset:4px}
+a:hover{text-decoration:underline}
+header,footer,nav,.brand,.toolbar,.list button{display:flex;align-items:center}
+header,footer,#features,.policy main{max-width:1180px;width:90%;margin:auto}
+header{justify-content:space-between;padding:26px 0}
+header a,.cta,footer a{text-decoration:none;color:inherit}
+.brand{gap:10px;font-weight:700;font-size:24px;letter-spacing:-1px}
+nav,footer{gap:32px;font-weight:500;font-size:15px}
+.hero,.about,.caption{text-align:center}
+.hero{padding:60px 5% 0;position:relative;z-index:1}
+.eyebrow,aside b,.grid span{font:600 12px/1.6 ui-monospace,monospace;text-transform:uppercase;letter-spacing:2px;color:#356588}
+h1,h2{font:normal clamp(55px,7.6vw,113px)/1.04 Georgia,serif;letter-spacing:-.055em;margin:16px 0 22px}
+em{color:#2c668b}
+.lede,.about p{max-width:615px;margin:0 auto 28px;font-size:clamp(17px,1.5vw,20px);color:#38566c;text-wrap:pretty}
+.cta{display:inline-flex;align-items:center;gap:20px;background:#123b5b;color:white;border-radius:30px;padding:11px 23px;font-size:16px;font-weight:500}
+.cta span{font-size:19px}
+.cta:hover{background:#205b82;text-decoration:none}
+.scene{margin-top:-138px;padding:202px 0 0;background:url(ridge.svg) center bottom 50px / 100% calc(100% - 50px) no-repeat}
+.mac{margin:auto;width:min(810px,85%);border:1px solid #fff;background:#f1f5f8;border-radius:19px;box-shadow:0 20px 50px #0b324c25,0 2px 6px #11243318;overflow:hidden;font-size:15px}
+.toolbar{padding:16px 22px;gap:15px;border-bottom:1px solid #d7e0e7}
+.toolbar i{width:12px;height:12px;border-radius:50%;background:#ff615c;box-shadow:20px 0 #ffbd44,40px 0 #00ca4e;margin-right:52px}
+.toolbar span{margin-left:auto;font-size:13px;color:#506377}
+.panes{display:grid;grid-template-columns:31% 1fr;min-height:390px}
+.list{padding:22px 12px}
+.list b{display:block;color:#637282;font-size:13px;margin:0 10px 10px}
+.list button{font:inherit;font-weight:500;gap:10px;cursor:pointer;width:100%;padding:12px 10px;border:0;background:none;border-radius:10px;color:inherit}
+.list button:hover{background:#dee9ef}
+.list button[aria-pressed=true]{color:white;background:#2566a6}
+.list span{display:grid;place-items:center;background:#f7d4b6;color:#723920;border-radius:50%;width:34px;height:34px;font-size:12px}
+.list button:nth-of-type(2) span{background:#dedcf4;color:#463d7e}
+.list button:last-child span{background:#cde4ce;color:#225439}
+.list small{margin-left:auto}
+.messages{padding:28px 34px;background:white;line-height:1.5}
+.messages h3{font-size:23px;margin:6px 0 20px;letter-spacing:-.6px}
+.messages p{margin-bottom:12px}
+hr{margin:16px 0;border:0;border-top:1px solid #e4e8ec}
+.caption{margin-top:28px;font-size:14px;color:#516678}
+#features{padding:100px 0}
+h2{font-size:clamp(38px,5vw,68px)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;margin-top:50px}
+.grid section{border-top:1px solid #bbced4;padding-top:18px}
+.grid h3{font-size:22px;letter-spacing:-.6px;margin:14px 0 8px}
+.grid p{color:#425d72}
+.about{background:#e3eff5;padding:70px 6%}
+footer{padding:36px 0;flex-wrap:wrap}
+footer span{margin-right:auto}
+.policy main{display:grid;grid-template-columns:240px minmax(0,750px);gap:8%;padding:65px 0}
+aside{position:sticky;top:40px;align-self:start;display:grid;gap:14px;font-size:15px}
+aside a{text-decoration:none}
+article{overflow-wrap:anywhere}
+article h1{font-size:clamp(44px,5vw,72px)}
+article h2{font-size:clamp(30px,3vw,40px);margin-top:48px;scroll-margin-top:25px;letter-spacing:-.035em}
+article p,article li{margin-bottom:18px}
+article ul{padding-left:20px}
+.policy footer{border-top:1px solid #bbced4}
+@media(max-width:780px){
+header{padding:18px 0}.brand{font-size:19px;gap:6px}.brand img{width:29px;height:29px}
+nav,footer{font-size:13px;gap:14px}
+.hero{padding-top:46px}h1 em{display:block}.scene{margin-top:-40px;padding-top:118px;background-size:110% calc(100% - 50px)}
+.mac{width:92%;font-size:14px}.panes,.policy main,.grid{display:block}
+.list{display:flex;padding:6px;gap:3px}.list b,.list small,.list span,aside{display:none}
+.list button{justify-content:center;text-align:center;font-size:13px;padding:9px 0}
+.messages{padding:20px;min-height:375px}.messages h3{font-size:21px}
+#features,.policy main{padding:55px 0}.grid{margin-top:28px}.grid section{margin-bottom:24px}.caption{font-size:12px}
+footer span{width:100%}}
+@media(max-width:380px){nav{gap:9px}nav a:first-child{display:none}}
