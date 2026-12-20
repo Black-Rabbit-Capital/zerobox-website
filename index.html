@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zerobox · Email for Mac by Black Rabbit</title><meta name="description" content="Read email by sender, snooze messages and track follow-ups across your accounts in Zerobox for macOS.">
+<link rel="icon" href="./mark.svg"><link rel="stylesheet" href="./site.css">
+</head><body class="home" id="top">
+<header><a class="brand" href="./"><img alt="" src="./mark.svg" width="36" height="36">Zerobox</a>
+<nav><a href="./#features">Features</a><a href="./privacy/">Privacy</a><a href="mailto:support@blackrabbit.capital">Support ↗</a></nav></header>
+<main>
+<section class="hero">
+<p class="eyebrow">Email for Mac</p>
+<h1>One sender <em>at a time.</em></h1>
+<p class="lede">Zerobox groups your mail by sender so you can read related messages together, clear the ones you’re done with, and come back to the rest.</p>
+<a class="cta" href="#features">Explore Zerobox <span>↓</span></a>
+</section>
+<section class="scene" aria-label="Interactive example with fictional mail">
+<div class="mac">
+<div class="toolbar"><i></i><strong>All Inboxes</strong><span>Senders</span></div>
+<div class="panes">
+<div class="list"><b>Senders</b>
+<button aria-pressed="true"><span>ML</span>Maya Lee <small>3</small></button>
+<button aria-pressed="false"><span>JS</span>Jon Silva <small>2</small></button>
+<button aria-pressed="false"><span>FC</span>Field Club <small>4</small></button>
+</div>
+<div class="messages" aria-live="polite">
+<div><b>Maya Lee</b><h3>Cabin for the weekend</h3><p>Hi Alex,</p><p>I found a cabin on the north shore. There’s a trail down to the water and a little dock where we can watch the sunrise.</p><p>Should I book it for Saturday?</p><hr>Trail map<hr>Train times</div>
+<div hidden><b>Jon Silva</b><h3>Prints are ready</h3><p>Hi Alex,</p><p>The prints came back this morning. The deep blue in your lake photo looks great on the cotton paper.</p><p>Stop by the studio anytime after two.</p><hr>Paper samples</div>
+<div hidden><b>Field Club</b><h3>Sunday bird walk</h3><p>Meet at the east gate at 8 am. We’ll follow the boardwalk to the hide and look for herons.</p><p>We have spare binoculars if you need a pair.</p><hr>Autumn calendar<hr>Volunteer morning<hr>Notes from the marsh</div>
+</div>
+</div></div>
+</section>
+<p class="caption">Interactive preview · Choose a sender to see their mail.</p>
+<section id="features"><p class="eyebrow">Inside Zerobox</p><h2>Find a rhythm that fits.</h2>
+<div class="grid">
+<section><span>01</span><h3>Read by sender</h3><p>Choose a person or newsletter to see their messages together. Switch back to a chronological list whenever you like.</p></section>
+<section><span>02</span><h3>Pick a time to return</h3><p>Snooze a message on your Mac until you need it. Set a follow-up to keep track of a reply you’re waiting for.</p></section>
+<section><span>03</span><h3>Keep images on hold</h3><p>Remote images stay blocked by default. Load them for an individual message when you want to see them.</p></section>
+</div></section>
+<section class="about"><h2>Your mail, on your Mac.</h2><p>Zerobox connects directly to your mail provider. It uses mailbox access to display, search and organize messages, sync drafts and send your replies. Your saved credentials stay in macOS Keychain.</p><a href="privacy/">Read the privacy policy →</a></section>
+</main>
+<script>
+const choices=document.querySelectorAll('.list button');
+choices.forEach((button,index)=>button.addEventListener('click',()=>{
+ choices.forEach((option,i)=>option.setAttribute('aria-pressed',i===index));
+ document.querySelectorAll('.messages>div').forEach((pane,i)=>pane.hidden=i!==index);
+}));
+</script>
+
+<footer><span>© 2026 Black Rabbit</span><a href="./privacy/">Privacy policy</a><a href="mailto:support@blackrabbit.capital">Contact support ↗</a></footer>
+</body></html>
